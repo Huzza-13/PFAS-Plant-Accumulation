@@ -1,0 +1,3 @@
+scenario,prediction,n,studies,R2,RMSE,MAE,equal_study_RMSE
+Lab: omit largest study,Primary-model predictions on same records,640,20,0.51018903261537,0.7028316436973572,0.538051411001749,0.7420405992601868
+Lab: omit largest study,Sensitivity predictions,640,20,0.47550421087785244,0.7272907379858626,0.5508133929546506,0.7444548335243911
