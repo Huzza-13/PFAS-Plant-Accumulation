@@ -32,4 +32,4 @@ Outputs are written to `results/`. Pass `--jobs 1` to use a single worker for sc
 
 `data/modeling.xlsx` contains the laboratory and field records in the order used for the analysis. `data/modeling_provenance.csv` links retained records to published sources by worksheet and row and records the corresponding model inputs. Compound descriptors were calculated before this workflow. The workbook supplies those values and the code reproduces the compound-level correlations and redundancy screening reported in Figure S4.
 
-The repository covers the machine-learning analysis. The previous study–PFAS cross-validation workflow and its corresponding dataset are archived in [the prior Git revision](https://github.com/Huzza-13/PFAS-Plant-Accumulation/tree/6819384507727d1d5aa11963b5493dab2d006b53).
+The repository covers the machine-learning analysis.
